@@ -477,7 +477,8 @@ const AgenciesMarketingTeams = () => {
                     />
                 </div>
             </section>
-<Solutions/>
+            
+            <Solutions />
 
             {/* Final CTA */}
             <section className="px-5 py-20 bg-gray-950">

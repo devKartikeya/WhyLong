@@ -1,4 +1,3 @@
-
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import MoreThanShortener from "../../components/Home/MoreThanShortener";
@@ -338,7 +337,9 @@ const SmallBusinesses = () => {
                         </div>
                     </div>
                 </section>
+
                 <Solutions />
+
                 {/* Final CTA */}
                 <section className="px-5 py-20 bg-gray-950">
                     <div className="mx-auto max-w-5xl rounded-3xl bg-white px-6 py-14 text-center text-black sm:px-12">
@@ -360,6 +361,7 @@ const SmallBusinesses = () => {
                         </Link>
                     </div>
                 </section>
+
                 <SolutionsFAQ solution={"Small Businesses"} faqs={faqs} />
                 <MoreThanShortener />
             </main>
