@@ -4,6 +4,7 @@ const cookieParser = require("cookie-parser");
 const urlRouter = require("./urls/urls.route");
 const userRouter = require("./users/users.route");
 const emailRouter = require("./email/email.route");
+const certificateRouter = require("./certificates/certificate.route");
 const corsOptions = require("./configurations/cors");
 const helmetConfig = require("./configurations/helmet");
 const accessLogStream = require("./configurations/logs");
@@ -32,6 +33,7 @@ app.get("/health", (req, res) => {
 app.use("/users", userRouter);
 app.use("/urls", urlRouter);
 app.use("/email", emailRouter);
+app.use("/certificates", certificateRouter); /* Mount the certificate router at /certificates */
 
 /* Redirect Endpoint */
 app.get("/:shortCode", redirectUrlController);

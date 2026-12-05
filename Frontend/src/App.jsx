@@ -20,19 +20,20 @@ import PrivacyPolicy from "./pages/legal/PrivacyPolicy";
 import UrlShortener from "./pages/products/URLShortener";
 import DashboardLayout from "./dashboard/DashboardLayout";
 import WhyLongVsBitly from "./pages/blogs/WhyLongVsBitly";
+import VerifyCertificate from "./pages/VerifyCertificate";
 import PublicPagesLayout from "./routes/PublicPagesLayout";
 import AnalyticsPage from "./pages/products/AnalyticsPage";
 import GitHubQRGuide from "./pages/Tutorials/GitHubQRGuide";
 import WhyLongVsTinyURL from "./pages/blogs/WhyLongVsTinyURL";
+import SmallBusinesses from "./pages/solutions/SmallBusinesses";
+import ContentCreators from "./pages/solutions/ContentCreators";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import LinkAnalyticsBlog from "./pages/blogs/LinkAnalyticsBlog";
 import TermsAndConditions from "./pages/legal/TermsAndConditions";
 import InstagramQRGuide from "./pages/Tutorials/InstagramQRGuide";
 import HowToShortenALongURL from "./pages/blogs/HowToShortenALongURL";
-import QRCodeGeneratorPage from "./pages/products/QRCodeGeneratorPage";
 import CustomizedQRCodeBlog from "./pages/blogs/CustomizedQRCodeBlog";
-import SmallBusinesses from "./pages/solutions/SmallBusinesses";
-import ContentCreators from "./pages/solutions/ContentCreators";
+import QRCodeGeneratorPage from "./pages/products/QRCodeGeneratorPage";
 import AgenciesMarketingTeams from "./pages/solutions/AgenciesMarketing";
 
 const App = () => {
@@ -68,6 +69,7 @@ const App = () => {
                     <Route path="/solutions/small-businesses" element={<SmallBusinesses />} />
                     <Route path="/solutions/content-creators" element={<ContentCreators />} />
                     <Route path="/solutions/agencies-marketing-teams" element={<AgenciesMarketingTeams />} />
+                    <Route path="/verify-certificate/:certificateId" element={<VerifyCertificate />} />
                 </Route>
 
                 <Route path="/founder/kartikeya-mishra" element={<Founder />} />

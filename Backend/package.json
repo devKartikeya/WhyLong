@@ -23,6 +23,8 @@
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.9.4",
     "morgan": "^1.12.1",
+    "pdfkit": "^0.21.0",
+    "qrcode": "^1.5.4",
     "redis": "^6.2.1",
     "rotating-file-stream": "^3.2.10",
     "ua-parser-js": "^2.0.10"
